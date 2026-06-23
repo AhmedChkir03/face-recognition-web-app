@@ -1,0 +1,39 @@
+﻿# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# Local datasets and private biometric data
+data/
+raw_datasets/
+
+# Trained models and serialized outputs
+models/
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# Local secrets / credentials
+.env
+.env.*
+kaggle.json
+CUsersUserDownloadskaggle.json/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
